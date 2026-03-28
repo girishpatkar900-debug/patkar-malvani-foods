@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाटकर मालवणी Foods</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    background:#fff8f2;
+}
+
+header {
+    background:#8B0000;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+h1 {margin:0;}
+.tagline {font-size:14px;}
+
+.container {
+    padding:20px;
+}
+
+.product {
+    background:white;
+    padding:15px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.product h2 {
+    margin:0;
+    color:#8B0000;
+}
+
+.price {
+    font-size:18px;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+button {
+    background:green;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    width:100%;
+    font-size:16px;
+}
+
+footer {
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>पाटकर मालवणी Foods</h1>
+<p class="tagline">शुद्ध कोकणातील नैसर्गिक प्रॉडक्ट</p>
+</header>
+
+<div class="container">
+
+<div class="product">
+<h2>कोकम सोल (1 किलो)</h2>
+<p>उत्तम दर्जाचे कोकम सोल - घरगुती आणि नैसर्गिक</p>
+<div class="price">₹650</div>
+<button onclick="order('कोकम सोल 1 किलो')">WhatsApp वर ऑर्डर करा</button>
+</div>
+
+<div class="product">
+<h2>कोकम आगळ (1 लिटर)</h2>
+<p>शुद्ध कोकम आगळ - आरोग्यासाठी फायदेशीर</p>
+<div class="price">₹300</div>
+<button onclick="order('कोकम आगळ 1 लिटर')">WhatsApp वर ऑर्डर करा</button>
+</div>
+
+</div>
+
+<footer>
+<p>Order साठी WhatsApp करा: 9518956551</p>
+</footer>
+
+<script>
+function order(product){
+    let phone = "919518956551";
+    let message = "मला ऑर्डर करायची आहे: " + product;
+    let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
